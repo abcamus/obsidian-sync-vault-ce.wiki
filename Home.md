@@ -1,6 +1,6 @@
-# Sync Vault CE 维基
+# Obsidian Sync Vault Wiki
 
-欢迎使用 **Sync Vault CE**！这是一个为 Obsidian 打造的高效同步插件，支持百度网盘、S3 协议存储以及 P2P 实时同步。
+欢迎使用 **Obsidian Sync Vault**！这是一个为 Obsidian 打造的高效数据同步和管理插件，通过网盘超链接与 MCP 协议，让 Obsidian 成为 AI 时代的云端知识生产力引擎。
 
 ### ✨ 核心特性
 - **多端同步**：轻松连接移动端与桌面端。
