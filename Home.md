@@ -11,9 +11,9 @@
 ### 🛠️ 快速链接
 - **首次使用？** 请阅读 [[新手指南]]。
 - **了解用户界面？** 请阅读 [[用户界面]]。
-- **想要精细控制？** 查看 [[常见操作]]。
+- **想要精细控制？** 查看 [[其他操作]]。
 - **遇到同步问题？** 访问 [[常见问题]]。
-- **想要接入Agent？** 参考 [[Sync Vault MCP]] 和 [[Sync Vault CLI]]
+- **想要接入Agent？** 参考 [[MCP]] 和 [[CLI]]
 
 ---
 [GitHub 仓库](https://github.com/abcamus/obsidian-sync-vault-ce) | [问题反馈](https://github.com/abcamus/obsidian-sync-vault-ce/issues)
