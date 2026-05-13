@@ -16,11 +16,14 @@
 
 ## 查看实时同步状态
 
-桌面端：点击右下角 👥 状态按钮，打开视图，如图所示：![alt text](asset/peer-view.png)
+桌面端：点击右下角 👥 状态按钮，打开视图，如图所示：
+
+<img src="asset/peer-view.png" width="400" alt="peer-view">
+
 移动端：点击 Obsidian 右下角 功能菜单按钮，选择 【协作详情】
 
 ## 演示
 
 ### 图片传输中
 
-![alt text](asset/relay-in-progress.png)
+<img src="asset/relay-in-progress.png" width="500" alt="relay-in-progress">
