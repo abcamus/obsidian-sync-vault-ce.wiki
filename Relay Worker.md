@@ -1,6 +1,6 @@
 `Sync Vault` 支持通过 Relay 进行实时同步（最低版本要求 1.13.7）。
 
-## 选择Relay
+## 开启Relay
 
 有两种方式使用 Relay，一是 `Sync Vault` 维护的 公共Relay；二是自部署 Relay。两者都通过【同步与协作】-【服务提供商】进行配置。
 
@@ -20,7 +20,13 @@
 
 <img src="asset/peer-view.png" width="400" alt="peer-view">
 
-移动端：点击 Obsidian 右下角 功能菜单按钮，选择 【协作详情】
+移动端：点击 Obsidian 右下角 功能菜单按钮，选择【协作详情】
+
+## 自部署 Relay
+
+- Sync Vault 提供的Relay Worker，地址为： https://relay.sync-vault.com/relay 位于 Cloudflare，可能出现网络不稳定的情况。
+
+- 自部署 Relay：根据自己的需求独立部署Relay，由于 Relay 部署服务目前暂未上线，如需协助部署，请 向我 [提Issue](https://github.com/abcamus/obsidian-sync-vault-ce/issues/new/choose)
 
 ## 演示
 
