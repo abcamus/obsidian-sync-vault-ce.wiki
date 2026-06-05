@@ -26,7 +26,7 @@
 
 - Sync Vault 提供的Relay Worker，地址为： https://relay.sync-vault.com/relay 位于 Cloudflare，可能出现网络不稳定的情况。
 
-- 自部署 Relay：根据自己的需求独立部署Relay，由于 Relay 部署服务目前暂未上线，如需协助部署，请 向我 [提Issue](https://github.com/abcamus/obsidian-sync-vault-ce/issues/new/choose)
+- 自部署 Relay：参考 [roomcast](https://github.com/abcamus/roomcast)
 
 ## 演示
 
